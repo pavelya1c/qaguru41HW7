@@ -31,7 +31,7 @@ public class ParamTests extends TestBase {
         open("/searchexcursions");
         allPages.clickCountry()
                 .selectCountry(value);
-                sleep(2000);
+        sleep(2000);
         allPages.clickCity()
                 .selectCity(randomCity)
                 .openCalendar()
@@ -71,14 +71,14 @@ public class ParamTests extends TestBase {
 
     static Stream<Arguments> verifyH1TextForDifferentServicesTest() {
         return Stream.of(
+
                 Arguments.of(SearchEnum.Excursions, List.of("Незабываемые впечатления навсегда!")),
                 Arguments.of(SearchEnum.Transfers, List.of("Подберем для вас такой трансфер, какой захотите")),
                 Arguments.of(SearchEnum.Certificates, List.of("Электронный подарочный сертификат")),
                 Arguments.of(SearchEnum.Yachtrent, List.of("Превратите путешествие")),
                 Arguments.of(SearchEnum.Insurances, List.of("Расширенное страхование")),
                 Arguments.of(SearchEnum.Airportservices, List.of("Услуги в аэропорту"))
-//                Arguments.of(SearchEnum.Onboardservice, List.of("Услуги на борту самолета")),
-//                Arguments.of(SearchEnum.Hotelservices, List.of("Устроить праздник в отпуске"))
+
         );
     }
 
@@ -92,35 +92,5 @@ public class ParamTests extends TestBase {
 
     }
 
-
-
-    @Test
-    public void fsSite2() {
-        open("/searchexcursions");
-        $(byText("Экскурсии")).click();
-        $$("h1").shouldHave(texts("Незабываемые впечатления навсегда!"));
-
-
-    }
-
-
-
-
-
-
-//    public static void main(String[] args){
-//        System.out.println(SearchEnum.EXCURSIONS.description);
-//        System.out.println(SearchEnum.TRANSFERS.description);
-//    }
-
-
-
-
-//    @ParameterizedTest
-//    public void displayTest(){
-//        open("/searchexcursions");
-//        $(.links__link).$
-//
-//    }
 
 }

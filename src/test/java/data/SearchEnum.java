@@ -7,9 +7,8 @@ public enum SearchEnum {
     Certificates("Сертификаты"),
     Yachtrent("Яхты"),
     Insurances("Страхование"),
-    Airportservices("В аэропорту"),
-    Onboardservice("На борту самолета"),
-    Hotelservices("В отеле");
+    Airportservices("В аэропорту");
+
 
 
     public final String description;
