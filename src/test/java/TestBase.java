@@ -1,7 +1,11 @@
 import com.codeborne.selenide.Configuration;
+import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
 
+import static com.codeborne.selenide.Selenide.closeWebDriver;
+
 public class TestBase {
+
     @BeforeAll
     static void beforeAll() {
         Configuration.baseUrl = "https://fstravel.com";
@@ -10,6 +14,11 @@ public class TestBase {
         Configuration.timeout = 5000;
         Configuration.headless = false;
         //  Configuration.holdBrowserOpen = false;
-
     }
+
+    @AfterEach
+    void tearDown() {
+        closeWebDriver();
+    }
+
 }
